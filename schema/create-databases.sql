@@ -1,1 +1,6 @@
-CREATE DATABASE hospital_db;
+SELECT room_no, COUNT(*)
+FROM patients
+GROUP BY room_no ;
+ 
+
+

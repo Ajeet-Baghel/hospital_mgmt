@@ -1,5 +1,4 @@
-INSERT INTO medicine(medicine_id, medicine_name,price,stock_quantity)
-VALUES
+
 INSERT INTO medicine (medicine_id, medicine_name, price, stock_quantity)
 VALUES
 (1, 'Paracetamol 500mg', 25, 200),
